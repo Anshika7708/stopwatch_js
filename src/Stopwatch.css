@@ -1,0 +1,136 @@
+/* Shared container styles */
+.stopwatch-container {
+  text-align: center;
+  margin-top: 10vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s ease;
+}
+
+/* Light mode */
+.stopwatch-container.light {
+  background: linear-gradient(135deg, #d0e2ff, #ffffff);
+  color: #333;
+}
+
+/* Dark mode */
+.stopwatch-container.dark {
+  background: linear-gradient(135deg, #2c3e50, #4b6584);
+  color: #f1f1f1;
+}
+
+.stopwatch-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.stopwatch-time {
+  font-size: 3rem;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* Buttons */
+.stopwatch-buttons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start {
+  background-color: #00b894;
+  color: white;
+}
+
+.stop {
+  background-color: #d63031;
+  color: white;
+}
+
+.reset {
+  background-color: #0984e3;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Toggle switch */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.mode-label {
+  margin-left: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Custom toggle switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #3498db;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
